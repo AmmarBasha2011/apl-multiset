@@ -1,20 +1,20 @@
 {
-  "name": "multiset",
-  "package": "multiset",
-  "version": "1.0.0",
-  "title": "مكتبة multiset — مكتبة multiset للغة APL للغة APL",
-  "description": "مكتبة multiset للغة APL. كلمات عربية للغة APL تلف حزمة multiset.",
-  "entry": "multiset_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "multiset"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "multiset"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-multiset"
+ "name": "multiset",
+ "package": "multiset",
+ "version": "1.0.0",
+ "title": "مكتبة multiset للغة APL",
+ "description": "مكتبة multiset للغة APL. كلمات عربية للغة APL تلف حزمة multiset.",
+ "entry": "multiset_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "multiset"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "multiset"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-multiset"
 }
